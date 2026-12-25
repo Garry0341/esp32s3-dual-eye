@@ -1,0 +1,11 @@
+# Arduino / ESP-IDF / Python / IDE artifacts
+build/
+__pycache__/
+*.pyc
+*.bin
+*.elf
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
